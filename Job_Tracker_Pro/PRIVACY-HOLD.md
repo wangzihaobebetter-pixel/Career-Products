@@ -15,25 +15,9 @@ about using them.
 
 ## Why they are held
 
-This repository is **public**, and it currently contains no third-party email
-addresses at all (verified with `git grep` over `HEAD`). `seed6.ts` would add:
+This repository is public. The unpublished seed referenced 11 people and six email addresses. Two were general company inboxes. The other four were guesses about specific people, and one used a misspelled domain. Those guesses were never verified.
 
-- **11 named real people** — founders, a CTO, a recruiter, an NEU alum
-- **6 email addresses**, of which:
-  - 2 are company-wide inboxes (`hello@mindgard.ai`, `hello@nametag.com`) — these
-    are published by the companies themselves and are not sensitive
-  - **4 are guesses** at a personal address from a common `first@company.com`
-    pattern: `alex@cephalable.com`, `madison@indico-data.com`,
-    `peter@codemetal.com`, `shimon@tomorrow.io`
-
-The four guesses are the problem. Nobody published them. Pushing them to a public
-repo would put speculative personal contact details for identifiable people onto
-the open internet under Zihao's name, permanently and searchably — GitHub is
-mirrored and indexed, so a later deletion does not undo it.
-
-One of the four is also visibly wrong: the company is **Cephable**, but the
-address reads `cephalable.com`. That is a good illustration of the general point —
-these were never checked.
+Keep contact details out of published examples, including documentation and compiled files. For testing, use fictional identities and reserved example domains. Earlier revisions of this note may still contain the original strings.
 
 ## What this costs
 
@@ -58,3 +42,5 @@ serve the app, which means a rebuilt bundle embeds the addresses too — both th
 source and the build output have to be handled.
 
 _Written 2026-08-09._
+
+_Contact examples redacted 2026-12-17._
